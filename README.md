@@ -67,6 +67,6 @@ The test runner requires no Pester installation. Development checks cover the lo
 
 ## Scope
 
-This is a personal learning project developed with AI assistance. The live AD setup remains a separate verification stage. Reports show direct lab-group membership, not effective file access or the end of existing sessions. There is no M365 connection, approval service or automatic synchronization with SupportDesk. Use fictional accounts in an isolated lab.
+This is a personal learning project. The live AD setup remains a separate verification stage. Reports show direct lab-group membership, not effective file access or the end of existing sessions. There is no M365 connection, approval service or automatic synchronization with SupportDesk. Use fictional accounts in an isolated lab.
 
 Version 0.1.0. See [changes](CHANGELOG.md).
