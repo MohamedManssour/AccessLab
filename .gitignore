@@ -1,0 +1,8 @@
+data/
+*.log
+*.iso
+*.vhdx
+*.avhdx
+*.zip
+.DS_Store
+
