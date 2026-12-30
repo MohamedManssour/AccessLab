@@ -1,5 +1,7 @@
 # AccessLab
 
+[![Checks](https://github.com/MohamedManssour/AccessLab/actions/workflows/check.yml/badge.svg)](https://github.com/MohamedManssour/AccessLab/actions/workflows/check.yml)
+
 A PowerShell lab for employee onboarding, department changes and offboarding.
 
 CSV requests become a preview of account and group changes. Applying a request produces a report and an operation journal. The default backend uses local JSON files, so the complete workflow can be practised without creating Windows accounts.

@@ -2,11 +2,15 @@
 
 Prepared 29 December 2026. These are implementation checks, not claims that the learner has completed Windows administration exercises.
 
+## GitHub Actions update - 29 December 2026
+
+[The corrected workflow run](https://github.com/MohamedManssour/AccessLab/actions/runs/52652945882) passed on Ubuntu with PowerShell 7 and on Windows with Windows PowerShell 5.1. The Windows log records 51 passed tests and zero failures. The initial workflow used a shell expression that GitHub rejected; explicit Linux and Windows jobs corrected the configuration. Tests continue to use the practice backend and mocked AD commands, not a live domain.
+
 ## Environment and result
 
 The dependency-free test runner was executed with **PowerShell 7.6.6 on Linux**: **51 tests passed, zero failed**. All supplied PowerShell scripts/modules parsed successfully in that runtime. No Pester or external PowerShell package is required to run these tests.
 
-The code targets Windows PowerShell 5.1-compatible syntax, but a Windows PowerShell 5.1 execution was **not** available here. The included GitHub workflow is configured for Windows PowerShell and Linux PowerShell; it has not been run in the user's repository.
+The original build environment did not provide Windows PowerShell 5.1. The published GitHub Actions workflow subsequently passed under Windows PowerShell 5.1 and Linux PowerShell, as recorded above.
 
 ## What the tests exercise
 
@@ -40,7 +44,7 @@ Internal test reports, screenshots and disposable state files are not included i
 
 ## Not yet verified
 
-- Execution under Windows PowerShell 5.1, Windows 10 Pro Hyper-V, or the user's processor/storage configuration.
+- Execution on the user's Windows 10 Pro host, including its Hyper-V, processor and storage configuration.
 - Actual VM creation, guest installation/activation, private networking or domain join.
 - Live ActiveDirectory module behaviour against Windows Server 2025.
 - Effective SMB/NTFS access, password policies, real account lockout, new sign-ins and existing-session handling.
