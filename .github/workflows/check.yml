@@ -1,17 +1,19 @@
 name: Check AccessLab
 on: [push, pull_request]
 jobs:
-  tests:
-    strategy:
-      matrix:
-        include:
-          - os: ubuntu-latest
-            shell: pwsh
-          - os: windows-latest
-            shell: powershell
-    runs-on: ${{ matrix.os }}
+  linux:
+    name: PowerShell 7 on Linux
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Functional and mocked-adapter tests
-        shell: ${{ matrix.shell }}
+        shell: pwsh
+        run: ./tests/Run-Tests.ps1
+  windows:
+    name: Windows PowerShell 5.1
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Functional and mocked-adapter tests
+        shell: powershell
         run: ./tests/Run-Tests.ps1
